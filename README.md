@@ -1,28 +1,32 @@
-# Teczo. Landing Page
+# Teczo Softwares Landing Page
 
-A simple, responsive company landing page built using HTML, CSS, and JavaScript.
+A responsive landing page built with HTML, CSS, and JavaScript based on the [teczosoftwares.com](https://teczosoftwares.com/) design reference.
 
 ## Links
 
 - **GitHub Repository:** https://github.com/chaitanyakrishnamadana/Teczo_task1
 - **Live Demo:** https://chaitanyakrishnamadana.github.io/Teczo_task1/
 
-## Files
+## Sections
 
-- `index.html` - Page structure and semantic sections (Header, Hero, About, Services, Contact Form, Footer)
-- `style.css` - Styling, Flexbox, CSS Grid, and responsive media queries
-- `script.js` - Mobile menu toggle, contact form validation, and dynamic footer year
+- Split 50/50 dark/light Hero with navigation, code editor mockup, and featured project cards
+- About (`Meet Teczo`) with collaboration overview
+- Services (`What we build`) 6-card responsive grid
+- Our Work (`CNE Tours`, `ASPIER`, `Koffea Dashboard`)
+- Process (`Discover`, `Define & design`, `Build & validate`, `Launch & evolve`)
+- Interactive FAQ accordion
+- Contact section with validated form
+- Dark Footer with navigation and contact links
 
-## Features
+## Project Files
 
-- Sticky navigation bar with mobile menu button
-- Responsive grid layout for About and Services sections
-- Contact form with basic client-side validation and confirmation message
-- Smooth scrolling and automatic current year in the footer
+- `index.html` - Semantic page structure and content
+- `style.css` - Colors, typography, Flexbox, CSS Grid, and responsive media queries
+- `script.js` - Mobile menu toggle, FAQ accordion, form validation, and footer year
 
-## How to Run Locally
+## Run Locally
 
-Open `index.html` directly in your browser, or serve the folder using:
+Open `index.html` directly in a browser, or serve the folder with:
 
 ```bash
 python3 -m http.server 8000
