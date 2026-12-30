@@ -1,19 +1,29 @@
 const menuBtn = document.getElementById("menu-btn");
-const nav = document.getElementById("nav");
+const mobileMenu = document.getElementById("mobile-menu");
 const form = document.getElementById("contact-form");
 const statusText = document.getElementById("form-status");
-const year = document.getElementById("year");
+const yearEl = document.getElementById("year");
 
-year.textContent = new Date().getFullYear();
+yearEl.textContent = new Date().getFullYear();
 
 menuBtn.addEventListener("click", function () {
-  nav.classList.toggle("show");
+  mobileMenu.classList.toggle("open");
 });
 
-const navLinks = nav.querySelectorAll("a");
-navLinks.forEach(function (link) {
+mobileMenu.querySelectorAll("a").forEach(function (link) {
   link.addEventListener("click", function () {
-    nav.classList.remove("show");
+    mobileMenu.classList.remove("open");
+  });
+});
+
+const faqButtons = document.querySelectorAll(".faq-question");
+
+faqButtons.forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    const item = btn.parentElement;
+    const icon = btn.querySelector(".faq-icon");
+    const isOpen = item.classList.toggle("open");
+    icon.textContent = isOpen ? "-" : "+";
   });
 });
 
@@ -37,6 +47,6 @@ form.addEventListener("submit", function (event) {
   }
 
   statusText.style.color = "#059669";
-  statusText.textContent = "Thank you, " + name + "! Your message has been sent.";
+  statusText.textContent = "Thank you, " + name + "! We received your message and will reply soon.";
   form.reset();
 });

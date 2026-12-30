@@ -3,119 +3,339 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teczo.</title>
+  <title>Teczo Softwares — Software for the way you work</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <div class="container header-box">
-      <a href="#home" class="logo">TECZO<span>.</span></a>
-
-      <button class="menu-btn" id="menu-btn">Menu</button>
-
-      <nav id="nav">
-        <a href="#home">Home</a>
+  <header class="hero-header" id="home">
+    <div class="hero-left">
+      <nav class="left-nav" id="nav">
         <a href="#about">About</a>
         <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
+        <a href="#work">Our work</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
       </nav>
+
+      <div class="hero-copy">
+        <h1>Software for<br>the way<br>you work.</h1>
+        <p>Custom software, digital products and connected systems shaped around the people who use them.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="pill-btn white-btn">Discuss your project</a>
+          <a href="#work" class="pill-btn dark-outline-btn">Explore our work</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="right-topbar">
+        <a href="#home" class="brand" aria-label="Teczo Softwares">
+          <svg viewBox="0 0 1024 162" class="logo-svg">
+            <g fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 14 H155 M85.5 14 V148" />
+              <path d="M209 14 H348 M209 81 H348 M209 148 H348" />
+              <path d="M540 34 C528 21 510 14 489 14 H449 C418 14 401 34 401 64 V98 C401 128 418 148 449 148 H489 C510 148 528 141 540 128" />
+              <path d="M594 14 H684 C724 14 732 28 732 49 C732 70 715 78 677 81 L646 83 C608 86 591 96 591 118 C591 139 603 148 640 148 H729" />
+              <rect x="781" y="14" width="159" height="134" rx="54" ry="54" />
+            </g>
+            <circle cx="1004.5" cy="143.5" r="18" fill="#10B981" />
+          </svg>
+        </a>
+        <div class="topbar-actions">
+          <a href="#contact" class="pill-btn black-btn">Let's talk</a>
+          <button type="button" class="menu-toggle" id="menu-btn">Menu</button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobile-menu">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Our work</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Let's talk</a>
+      </div>
+
+      <div class="showcase">
+        <div class="mini-note">
+          <strong>Thoughtfully designed.</strong>
+          <span>Connected by code.</span>
+        </div>
+
+        <div class="code-window">
+          <div class="window-bar">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="win-title">teczo-app / App.tsx</span>
+          </div>
+          <pre><code><span class="kw">import</span> { useState } <span class="kw">from</span> <span class="str">'react'</span>
+<span class="kw">import</span> { api } <span class="kw">from</span> <span class="str">'./api'</span>
+
+<span class="kw">export function</span> <span class="fn">Dashboard</span>() {
+  <span class="kw">const</span> [orders, setOrders] = <span class="fn">useState</span>([])
+
+  <span class="kw">async function</span> <span class="fn">load</span>() {
+    <span class="kw">const</span> data = <span class="kw">await</span> api.<span class="fn">get</span>(<span class="str">'/orders'</span>)
+    <span class="fn">setOrders</span>(data.items)
+  }
+
+  <span class="kw">return</span> &lt;Table rows={orders} /&gt;
+}</code></pre>
+          <div class="terminal-bar">
+            <span>$ npm run build</span>
+            <span class="ok">built in 1.2s</span>
+          </div>
+        </div>
+
+        <div class="project-pills">
+          <div class="project-chip">
+            <strong>Koffea</strong>
+            <span>Website / E-commerce</span>
+          </div>
+          <div class="project-chip">
+            <strong>CNE Tours</strong>
+            <span>Tourism &amp; Hospitality</span>
+          </div>
+          <div class="project-chip dark-chip">
+            <strong>ASPIER</strong>
+            <span>Website / Education</span>
+          </div>
+        </div>
+      </div>
     </div>
   </header>
 
   <main>
 
-    <section class="hero" id="home">
-      <div class="container">
-        <h1>We build simple and reliable digital products<span>.</span></h1>
-        <p>Teczo helps businesses grow with clean websites, mobile apps, and smart software solutions.</p>
-        <div class="hero-buttons">
-          <a href="#contact" class="btn">Contact Us</a>
-          <a href="#services" class="btn btn-outline">Our Services</a>
+    <section class="section light-section" id="about">
+      <div class="container split-grid">
+        <div>
+          <p class="eyebrow">Meet Teczo &middot; Based in Mysuru</p>
+          <h2>Your ambition.<br>Our engineering.<br>A shared direction.</h2>
+          <p class="muted">
+            Good technology should make the next step clearer. Whether you are bringing an idea to life or untangling a business workflow, we connect strategy, design and development around one goal: making the work better.
+          </p>
         </div>
-      </div>
-    </section>
 
-    <section class="section light-bg" id="about">
-      <div class="container">
-        <h2>About Us</h2>
-        <p class="section-text">
-          Teczo is a software and web development company focused on turning ideas into practical digital products. We work closely with startups and small businesses to build fast, easy-to-use websites and applications.
-        </p>
-
-        <div class="about-grid">
-          <div class="box">
-            <h3>Clean Code</h3>
-            <p>We write simple, maintainable code that is easy to update as your business grows.</p>
-          </div>
-          <div class="box">
-            <h3>Modern Design</h3>
-            <p>Every page is built to look clean and work smoothly on phones, tablets, and desktops.</p>
-          </div>
-          <div class="box">
-            <h3>Reliable Support</h3>
-            <p>We stay available after launch to help with updates, fixes, and improvements.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="services">
-      <div class="container">
-        <h2>Our Services</h2>
-        <p class="section-text">Here are the core services we offer to our clients.</p>
-
-        <div class="services-grid">
-          <div class="card">
-            <h3>Web Development</h3>
-            <p>Responsive company websites, portfolios, and web apps built with modern web technologies.</p>
-          </div>
-          <div class="card">
-            <h3>Mobile Apps</h3>
-            <p>Simple and fast Android and iOS apps tailored for your customers and team.</p>
-          </div>
-          <div class="card">
-            <h3>UI/UX Design</h3>
-            <p>Clean layouts, wireframes, and user-friendly interfaces for web and mobile products.</p>
-          </div>
-          <div class="card">
-            <h3>Custom Software</h3>
-            <p>Business tools, dashboards, and automation systems built around your daily workflow.</p>
-          </div>
-          <div class="card">
-            <h3>E-Commerce</h3>
-            <p>Online stores with easy product management, fast checkout, and mobile support.</p>
-          </div>
-          <div class="card">
-            <h3>IT Support</h3>
-            <p>Website maintenance, bug fixes, hosting setup, and technical guidance.</p>
+        <div class="about-card">
+          <p class="card-tag">A more connected way forward</p>
+          <h3>Built on thoughtful collaboration. Designed for what comes next.</h3>
+          <div class="about-stats">
+            <div>
+              <strong>Custom</strong>
+              <span>Software systems</span>
+            </div>
+            <div>
+              <strong>Web &amp; Mobile</strong>
+              <span>Digital products</span>
+            </div>
+            <div>
+              <strong>End-to-End</strong>
+              <span>Design to launch</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section light-bg" id="contact">
-      <div class="container contact-box">
-        <h2>Contact Us</h2>
-        <p class="section-text">Have a project in mind? Send us a message and we will reply soon.</p>
+    <section class="section white-section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">What we build</p>
+            <h2>From possibility to production.</h2>
+          </div>
+          <p class="muted">A focused set of capabilities and a connected approach to delivering them.</p>
+        </div>
 
-        <form id="contact-form">
+        <div class="cards-grid">
+          <article class="card">
+            <span class="card-num">01</span>
+            <h3>Custom software</h3>
+            <p>Operational tools, business systems and products built around the way you work.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">02</span>
+            <h3>Web experiences</h3>
+            <p>Clear websites and capable web applications built for real people across screens.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">03</span>
+            <h3>Mobile applications</h3>
+            <p>Useful experiences for the moments your customers and team are on the move.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">04</span>
+            <h3>SaaS platforms</h3>
+            <p>Turn a focused product idea into a platform with a practical path to its first release.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">05</span>
+            <h3>Connected systems</h3>
+            <p>APIs, data flows and integrations that bring separate business tools together.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">06</span>
+            <h3>Design &amp; quality</h3>
+            <p>Intuitive journeys, consistent interfaces and testing around the workflows that matter.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="work">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow light-eyebrow">Our work</p>
+            <h2>A closer look at our work.</h2>
+          </div>
+          <p class="dark-muted">From customer-facing websites to the tools behind everyday operations.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="work-card">
+            <p class="work-type">Website / Tourism</p>
+            <h3>CNE Tours</h3>
+            <p>Modern travel website helping customers explore packages and enquire easily from any device.</p>
+          </article>
+
+          <article class="work-card">
+            <p class="work-type">Website / Education</p>
+            <h3>ASPIER</h3>
+            <p>Clean educational platform organizing courses, admissions and program details clearly.</p>
+          </article>
+
+          <article class="work-card">
+            <p class="work-type">Admin platform</p>
+            <h3>Koffea Dashboard</h3>
+            <p>Orders, shipments and operational activity brought together in one connected view.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light-section" id="process">
+      <div class="container">
+        <p class="eyebrow">How we move forward</p>
+        <h2>Clear steps. Shared momentum.</h2>
+        <p class="muted process-intro">No mystery between the brief and the build. Agree the work, review the progress and make informed decisions together.</p>
+
+        <div class="process-grid">
+          <div class="process-item">
+            <span class="step-num">01</span>
+            <h3>Discover</h3>
+            <p>Understand the business, the users and the challenge.</p>
+          </div>
+
+          <div class="process-item">
+            <span class="step-num">02</span>
+            <h3>Define &amp; design</h3>
+            <p>Make the scope clear and shape the user experience.</p>
+          </div>
+
+          <div class="process-item">
+            <span class="step-num">03</span>
+            <h3>Build &amp; validate</h3>
+            <p>Develop in increments and test what matters most.</p>
+          </div>
+
+          <div class="process-item">
+            <span class="step-num">04</span>
+            <h3>Launch &amp; evolve</h3>
+            <p>Release with care and plan the next improvement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section white-section" id="faq">
+      <div class="container faq-wrap">
+        <div>
+          <p class="eyebrow">Before we begin</p>
+          <h2>Start with a good question.</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>What kind of projects can we discuss?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Websites, web and mobile applications, SaaS products, custom business systems and API integrations.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Do we need a complete specification?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>No. Bring the business challenge, intended users and constraints. Discovery turns those into a workable brief.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Can you improve our existing software?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Reviewing the codebase and workflow helps decide whether improvement, integration or a rebuild is best.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light-section" id="contact">
+      <div class="container split-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let's build what's next.</h2>
+          <p class="muted">Bring the challenge. We will work through the possibilities and reply within one business day.</p>
+          <div class="contact-details">
+            <div>
+              <span>Email</span>
+              <a href="mailto:info@teczosoftwares.com">info@teczosoftwares.com</a>
+            </div>
+            <div>
+              <span>Phone</span>
+              <a href="tel:+917337692174">+91 73376 92174</a>
+            </div>
+            <div>
+              <span>Location</span>
+              <p>Mysuru, Karnataka, India</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
           <div class="form-group">
             <label for="name">Name</label>
-            <input type="text" id="name" placeholder="Enter your name" required>
+            <input type="text" id="name" placeholder="Your name" required>
           </div>
-
           <div class="form-group">
             <label for="email">Email</label>
-            <input type="email" id="email" placeholder="Enter your email" required>
+            <input type="email" id="email" placeholder="you@company.com" required>
           </div>
-
           <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" rows="5" placeholder="Write your message" required></textarea>
+            <label for="message">Project details</label>
+            <textarea id="message" rows="4" placeholder="Tell us about what you are building..." required></textarea>
           </div>
-
-          <button type="submit" class="btn">Send Message</button>
+          <button type="submit" class="pill-btn black-btn full-btn">Discuss your project</button>
           <p id="form-status"></p>
         </form>
       </div>
@@ -123,10 +343,51 @@
 
   </main>
 
-  <footer>
-    <div class="container footer-box">
-      <p>&copy; <span id="year">2026</span> Teczo. All rights reserved.</p>
-      <a href="#home">Back to top</a>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="brand footer-brand" aria-label="Teczo Softwares">
+          <svg viewBox="0 0 1024 162" class="logo-svg">
+            <g fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 14 H155 M85.5 14 V148" />
+              <path d="M209 14 H348 M209 81 H348 M209 148 H348" />
+              <path d="M540 34 C528 21 510 14 489 14 H449 C418 14 401 34 401 64 V98 C401 128 418 148 449 148 H489 C510 148 528 141 540 128" />
+              <path d="M594 14 H684 C724 14 732 28 732 49 C732 70 715 78 677 81 L646 83 C608 86 591 96 591 118 C591 139 603 148 640 148 H729" />
+              <rect x="781" y="14" width="159" height="134" rx="54" ry="54" />
+            </g>
+            <circle cx="1004.5" cy="143.5" r="18" fill="#10B981" />
+          </svg>
+        </a>
+        <p class="footer-tagline">We engineer intelligent solutions. Software, systems and digital experiences built around your business.</p>
+      </div>
+
+      <div>
+        <h4>Build with us</h4>
+        <a href="#services">Custom software</a>
+        <a href="#services">Web applications</a>
+        <a href="#services">Mobile applications</a>
+        <a href="#services">SaaS platforms</a>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <a href="#about">About us</a>
+        <a href="#work">Our work</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:info@teczosoftwares.com">info@teczosoftwares.com</a>
+        <a href="tel:+917337692174">+91 73376 92174</a>
+        <span>Mysuru, India</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Teczo Softwares. All rights reserved.</p>
+      <a href="#home">Back to top &uarr;</a>
     </div>
   </footer>
 
